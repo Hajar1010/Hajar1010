@@ -22,9 +22,6 @@
 -  **[To-Do List App (C++)](https://github.com/Hajar1010/todo-list-cpp)**  
   A **team-built C++ console application** for managing tasks with sorting, filtering, recurring tasks, notifications, file persistence, and multilingual support.
 
--  **[Password Checker](https://github.com/Hajar1010/password-checker)**  
-  A password strength checker that evaluates passwords based on length, character variety, and complexity rules.
-
 ###  Web Projects
 -  **[Snake Game](https://github.com/Hajar1010/snake-game)**  
  A retro-style browser game built with HTML5, CSS3, and vanilla JavaScript, featuring a dark neon aesthetic, progressive difficulty scaling, and fluid collision tracking.
