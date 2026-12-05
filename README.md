@@ -3,8 +3,8 @@
 </p>
 
 ## 👋 About Me
- I'm a Computer Science student passionate about building fun and useful things with programming languages.  
- I enjoy working on mini-games, command-line apps, and interactive tools.  
+ I'm a Cybersecurity student passionate about building fun and useful things with programming languages.  
+ I enjoy working on mini-games, command-line apps, and interactive tools trying to intergrate security IT in my daily life.  
  Currently improving my skills in logic, clean code, and GitHub workflows.  
  Fun fact: I can spend hours debugging without realizing time is flying.
 
