@@ -29,15 +29,19 @@
 -  **[Snake Game](https://github.com/Hajar1010/snake-game)**  
  A retro-style browser game built with HTML5, CSS3, and vanilla JavaScript, featuring a dark neon aesthetic, progressive difficulty scaling, and fluid collision tracking.
 
+###  Desktop Apps
+-  **[Cryptiva](https://github.com/Hajar1010/cryptiva)**  
+ A JavaFX desktop password manager featuring multi-account vault isolation, password health tracking, favorites, trash recovery, and a clean dark-themed dashboard.
+
 ---
 
 ##  Skills & Tools
 
 - **Languages:** Python, C, C++, HTML, CSS, JavaScript, Java, SQL
-- **Frameworks & Libraries:** Django, Bootstrap  
+- **Frameworks & Libraries:** Django, Bootstrap, JavaFX  
 - **Tools:** Git, GitHub, VS Code, PyCharm  
 - **Operating Systems:** Linux (Ubuntu), Bash/Shell, MySQL
-- **Interests:** Web Development, Automation, Algorithms
+- **Interests:** Web Development, Automation, Algorithms, Desktop Apps
 
 
 ---
